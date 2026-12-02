@@ -138,8 +138,8 @@ Begin Form
         End
         Begin Tab
             BackStyle =0
-            Width =5103
-            Height =3402
+            Width =5100
+            Height =3420
         End
         Begin Page
             Width =1701
@@ -433,7 +433,7 @@ Begin Form
                     Left =30
                     Top =2430
                     Width =15240
-                    Height =6255
+                    Height =6240
                     FontSize =10
                     FontWeight =700
                     TabIndex =10

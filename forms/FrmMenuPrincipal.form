@@ -74,8 +74,8 @@ Begin Form
             FontName ="Tahoma"
         End
         Begin Tab
-            Width =5103
-            Height =3402
+            Width =5100
+            Height =3420
             FontName ="Tahoma"
             BorderLineStyle =0
         End
@@ -92,8 +92,8 @@ Begin Form
                     OverlapFlags =93
                     Left =375
                     Top =855
-                    Width =10590
-                    Height =3675
+                    Width =10560
+                    Height =3660
                     FontSize =10
                     FontWeight =700
                     Name ="CtbMenu"

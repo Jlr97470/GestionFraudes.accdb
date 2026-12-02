@@ -238,7 +238,7 @@ Public Function CreeExcelRepartitionEntite() As Boolean
 
       AppExcel.Visible = True
 
-      Set WkbClasseur = AppExcel.Workbooks.Open(CurrentProject.Path & "\ModeleRepartitionDeclaration.XLT")
+      Set WkbClasseur = AppExcel.Workbooks.Open(CurrentProject.Path & "\ModeleRepartitionDeclaration.xltx")
 
       Set WksFeuille = WkbClasseur.Worksheets("Repartition")
 
@@ -344,7 +344,7 @@ Public Function CreeExcelRecapitulatifMois(ByVal IntType As Integer, ByVal DatDe
 
    AppExcel.Visible = True
 
-   Set WkbClasseur = AppExcel.Workbooks.Open(CurrentProject.Path & "\ModeleRecapitulatifDeclaration.XLT")
+   Set WkbClasseur = AppExcel.Workbooks.Open(CurrentProject.Path & "\ModeleRecapitulatifDeclaration.xltx")
 
    Set WksFeuille = WkbClasseur.Worksheets("Recapitulatif")
 
